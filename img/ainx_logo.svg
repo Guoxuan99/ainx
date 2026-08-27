@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 170" width="100%" height="100%">
+  <defs>
+    <!-- Signature Blue-to-Cyan Brand Gradient -->
+    <linearGradient id="ainxGrad_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0553DB" />
+      <stop offset="45%" stop-color="#008BE3" />
+      <stop offset="100%" stop-color="#00C9B7" />
+    </linearGradient>
+
+    <!-- Tagline Gradient -->
+    <linearGradient id="taglineGrad_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0077D6" />
+      <stop offset="100%" stop-color="#00C2CB" />
+    </linearGradient>
+  </defs>
+
+  <!-- ================= LETTER A ================= -->
+  <g transform="translate(16, 12) scale(0.72)">
+    <path d="M 100 12
+C 118 12, 134 22, 146 42
+L 188 136
+C 196 152, 187 168, 171 168
+C 158 168, 148 158, 142 144
+L 115 116
+C 134 94, 130 72, 116 66
+C 107 62, 103 70, 100 78
+C 97 70, 93 62, 84 66
+C 70 72, 66 94, 85 116
+L 58 144
+C 52 158, 42 168, 29 168
+C 13 168, 4 152, 12 136
+L 54 42
+C 66 22, 82 12, 100 12 Z" fill="url(#ainxGrad_light)" />
+  </g>
+
+  <!-- ================= LETTERS I, N, X (#0A1128) ================= -->
+  <g fill="#0A1128">
+    <!-- Letter I -->
+    <rect x="180" y="24" width="22" height="98" rx="7" />
+
+    <!-- Letter N -->
+    <path d="M 230 31 
+             C 230 27, 233 24, 238 24 
+             L 247 24 
+             C 252 24, 256 26.5, 259.5 32 
+             L 301 91 
+             L 301 31 
+             C 301 27, 304 24, 309 24 
+             L 317 24 
+             C 322 24, 325 27, 325 31 
+             L 325 115 
+             C 325 119, 322 122, 317 122 
+             L 308 122 
+             C 303 122, 299 119.5, 295.5 114 
+             L 254 55 
+             L 254 115 
+             C 254 119, 251 122, 246 122 
+             L 238 122 
+             C 233 122, 230 119, 230 115 Z" />
+
+    <!-- Letter X: Main Diagonal (Top-Left to Bottom-Right) -->
+    <path d="M 356 31 
+             C 353 26, 357 24, 362 24 
+             L 379 24 
+             C 384 24, 388 26.5, 391 31 
+             L 462 115 
+             C 465 120, 461 122, 456 122 
+             L 439 122 
+             C 434 122, 430 119.5, 427 115 
+             Z" />
+
+    <!-- Letter X: Bottom-Left Arm -->
+    <path d="M 356 115 
+             C 353 120, 357 122, 362 122 
+             L 379 122 
+             C 384 122, 388 119.5, 391 115 
+             L 410 92 
+             L 394 73 
+             Z" />
+  </g>
+
+  <!-- ================= LETTER X: Top-Right Cyan/Blue Accent Arm ================= -->
+  <path d="M 427 52 
+           L 443 32 
+           C 446 27, 451 24, 456 24 
+           L 473 24 
+           C 478 24, 482 26, 479 31 
+           L 447 70 
+           Z" 
+        fill="url(#ainxGrad_light)" />
+
+  <!-- ================= TAGLINE: AI HEALTH. BETTER LIFE. ================= -->
+  <text x="250" y="156" 
+        text-anchor="middle" 
+        font-family="'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="16.5" 
+        font-weight="700" 
+        letter-spacing="7.2" 
+        fill="#008BE3">AI HEALTH. <tspan fill="#00C2CB">BETTER LIFE.</tspan></text>
+</svg>

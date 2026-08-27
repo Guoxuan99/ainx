@@ -1,0 +1,14 @@
+{
+  "name": "AINX Systems",
+  "short_name": "AINX",
+  "icons": [
+    {
+      "src": "/img/favicon/favicon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#08162F",
+  "background_color": "#08162F",
+  "display": "standalone"
+}

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ecoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08162F" />
+      <stop offset="100%" stop-color="#0B2247" />
+    </linearGradient>
+    <linearGradient id="ecoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0853CA" />
+      <stop offset="50%" stop-color="#2088C9" />
+      <stop offset="100%" stop-color="#3AC0C0" />
+    </linearGradient>
+    <filter id="ecoGlow">
+      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="700" height="500" rx="16" fill="url(#ecoBg)"/>
+
+  <!-- Center Hub: AINX -->
+  <g transform="translate(350, 250)">
+    <circle r="70" fill="#08162F" stroke="url(#ecoGrad)" stroke-width="3" filter="url(#ecoGlow)"/>
+    <circle r="55" fill="url(#ecoGrad)" opacity="0.15"/>
+    <text y="-8" font-family="'Outfit', sans-serif" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">AINX</text>
+    <text y="14" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#3AC0C0" letter-spacing="1.5" text-anchor="middle">SYSTEMS</text>
+    <text y="30" font-family="'Inter', sans-serif" font-size="9" fill="#D7E4EB" text-anchor="middle">Health AI Hub</text>
+  </g>
+
+  <!-- Connecting Lines -->
+  <g stroke="#2088C9" stroke-width="2" stroke-dasharray="6,4" opacity="0.7">
+    <line x1="350" y1="180" x2="350" y2="100"/>
+    <line x1="410" y1="210" x2="540" y2="150"/>
+    <line x1="410" y1="290" x2="540" y2="350"/>
+    <line x1="290" y1="290" x2="160" y2="350"/>
+    <line x1="290" y1="210" x2="160" y2="150"/>
+  </g>
+
+  <!-- 5 Stakeholder Nodes -->
+  <!-- 1. Clinicians (Top) -->
+  <g transform="translate(350, 80)">
+    <circle r="42" fill="#0B2046" stroke="#3AC0C0" stroke-width="2" filter="url(#ecoGlow)"/>
+    <text y="-4" font-family="'Outfit', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Clinicians</text>
+    <text y="14" font-family="'Inter', sans-serif" font-size="10" fill="#3AC0C0" text-anchor="middle">Medical Insight</text>
+  </g>
+
+  <!-- 2. Researchers (Top Right) -->
+  <g transform="translate(560, 140)">
+    <circle r="42" fill="#0B2046" stroke="#2EA5C4" stroke-width="2" filter="url(#ecoGlow)"/>
+    <text y="-4" font-family="'Outfit', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Researchers</text>
+    <text y="14" font-family="'Inter', sans-serif" font-size="10" fill="#2EA5C4" text-anchor="middle">Discovery &amp; Trials</text>
+  </g>
+
+  <!-- 3. Care Providers (Bottom Right) -->
+  <g transform="translate(560, 360)">
+    <circle r="42" fill="#0B2046" stroke="#0853CA" stroke-width="2" filter="url(#ecoGlow)"/>
+    <text y="-4" font-family="'Outfit', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Care Providers</text>
+    <text y="14" font-family="'Inter', sans-serif" font-size="10" fill="#2088C9" text-anchor="middle">Care Delivery</text>
+  </g>
+
+  <!-- 4. Governments (Bottom Left) -->
+  <g transform="translate(140, 360)">
+    <circle r="42" fill="#0B2046" stroke="#3AC0C0" stroke-width="2" filter="url(#ecoGlow)"/>
+    <text y="-4" font-family="'Outfit', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Governments</text>
+    <text y="14" font-family="'Inter', sans-serif" font-size="10" fill="#3AC0C0" text-anchor="middle">Public Health</text>
+  </g>
+
+  <!-- 5. Industry Partners (Top Left) -->
+  <g transform="translate(140, 140)">
+    <circle r="42" fill="#0B2046" stroke="#2088C9" stroke-width="2" filter="url(#ecoGlow)"/>
+    <text y="-4" font-family="'Outfit', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Industry Partners</text>
+    <text y="14" font-family="'Inter', sans-serif" font-size="10" fill="#2088C9" text-anchor="middle">Scale &amp; Tech</text>
+  </g>
+
+  <!-- Title Indicator -->
+  <text x="350" y="470" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#8FA4B5" letter-spacing="1.5" text-anchor="middle">COLLABORATIVE HEALTH AI ECOSYSTEM</text>
+</svg>

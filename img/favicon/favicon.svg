@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="100%" height="100%">
+  <defs>
+    <linearGradient id="favAinxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0553DB" />
+      <stop offset="45%" stop-color="#008BE3" />
+      <stop offset="100%" stop-color="#00C9B7" />
+    </linearGradient>
+  </defs>
+
+  <rect width="140" height="140" rx="32" fill="#FFFFFF" />
+  
+  <g transform="translate(15, 14) scale(0.55)">
+    <path d="M 100 12
+C 118 12, 134 22, 146 42
+L 188 136
+C 196 152, 187 168, 171 168
+C 158 168, 148 158, 142 144
+L 115 116
+C 134 94, 130 72, 116 66
+C 107 62, 103 70, 100 78
+C 97 70, 93 62, 84 66
+C 70 72, 66 94, 85 116
+L 58 144
+C 52 158, 42 168, 29 168
+C 13 168, 4 152, 12 136
+L 54 42
+C 66 22, 82 12, 100 12 Z" fill="url(#favAinxGrad)" />
+  </g>
+</svg>

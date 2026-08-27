@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="haBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08162F" />
+      <stop offset="100%" stop-color="#0F2D59" />
+    </linearGradient>
+    <linearGradient id="haAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0853CA" />
+      <stop offset="50%" stop-color="#2EA5C4" />
+      <stop offset="100%" stop-color="#3AC0C0" />
+    </linearGradient>
+    <filter id="haGlow">
+      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="450" rx="16" fill="url(#haBg)" />
+  
+  <!-- Subtle circular wave shapes -->
+  <circle cx="300" cy="225" r="160" fill="none" stroke="#2088C9" stroke-opacity="0.15" stroke-width="2" />
+  <circle cx="300" cy="225" r="110" fill="none" stroke="#3AC0C0" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="8,6" />
+  <circle cx="300" cy="225" r="60" fill="url(#haAccent)" opacity="0.15" filter="url(#haGlow)" />
+
+  <!-- Center Icon Group: Human Vitality & Care -->
+  <g transform="translate(250, 160)" fill="url(#haAccent)">
+    <!-- Heart & Human Vitality icon -->
+    <path d="M 50 15 C 40 0 15 5 10 25 C 5 45 35 70 50 85 C 65 70 95 45 90 25 C 85 5 60 0 50 15 Z" filter="url(#haGlow)" fill="url(#haAccent)"/>
+    <!-- Uplifted Human figure within -->
+    <circle cx="50" cy="38" r="7" fill="#FFFFFF"/>
+    <path d="M 40 54 Q 50 48 60 54 L 56 68 Q 50 64 44 68 Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Photo placeholder indicator badge -->
+  <g transform="translate(180, 290)">
+    <rect width="240" height="75" rx="12" fill="#08162F" fill-opacity="0.9" stroke="#3AC0C0" stroke-width="1.5" filter="url(#haGlow)"/>
+    <text x="120" y="32" font-family="'Outfit', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">HEALTHY AGEING &amp; CARE</text>
+    <text x="120" y="54" font-family="'Inter', sans-serif" font-size="12" fill="#3AC0C0" text-anchor="middle">Southeast Asia Proactive Journey</text>
+  </g>
+
+  <!-- Corner indicators -->
+  <text x="40" y="50" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#8FA4B5" letter-spacing="1">PHOTO PLACEHOLDER // AGEING &amp; INDEPENDENCE</text>
+  <path d="M 540 40 L 560 40 L 560 60" stroke="#3AC0C0" stroke-width="2" fill="none"/>
+  <path d="M 60 400 L 40 400 L 40 380" stroke="#3AC0C0" stroke-width="2" fill="none"/>
+</svg>
