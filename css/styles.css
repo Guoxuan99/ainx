@@ -59,7 +59,9 @@
 /* --------------------------------------------------------------------------
    2. CSS Reset & Base Styles
    -------------------------------------------------------------------------- */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -67,6 +69,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 16px);
   font-size: 16px;
   -webkit-text-size-adjust: 100%;
 }
@@ -79,9 +82,11 @@ body {
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  padding-bottom: env(safe-area-inset-bottom);
 }
 
-img, svg {
+img,
+svg {
   display: block;
   max-width: 100%;
   height: auto;
@@ -100,14 +105,20 @@ button {
   background: none;
 }
 
-ul, ol {
+ul,
+ol {
   list-style: none;
 }
 
 /* --------------------------------------------------------------------------
    3. Typography & Utility Classes
    -------------------------------------------------------------------------- */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-heading);
   color: var(--color-primary-navy);
   line-height: 1.25;
@@ -125,6 +136,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .text-gradient {
   background: var(--grad-official);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
@@ -166,10 +178,12 @@ h1, h2, h3, h4, h5, h6 {
     transform: scale(0.95);
     box-shadow: 0 0 0 0 rgba(58, 192, 192, 0.7);
   }
+
   70% {
     transform: scale(1);
     box-shadow: 0 0 0 8px rgba(58, 192, 192, 0);
   }
+
   100% {
     transform: scale(0.95);
     box-shadow: 0 0 0 0 rgba(58, 192, 192, 0);
@@ -205,6 +219,7 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center;
   justify-content: center;
   gap: 10px;
+  min-height: 48px;
   padding: 14px 30px;
   border-radius: var(--radius-full);
   font-family: var(--font-heading);
@@ -327,6 +342,9 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-primary-navy);
   position: relative;
   padding: 6px 0;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
 }
 
 .nav-link::after {
@@ -340,11 +358,13 @@ h1, h2, h3, h4, h5, h6 {
   transition: width var(--transition-fast);
 }
 
-.nav-link:hover, .nav-link.active {
+.nav-link:hover,
+.nav-link.active {
   color: var(--color-blue-intel);
 }
 
-.nav-link:hover::after, .nav-link.active::after {
+.nav-link:hover::after,
+.nav-link.active::after {
   width: 100%;
 }
 
@@ -394,8 +414,8 @@ h1, h2, h3, h4, h5, h6 {
   position: relative;
   padding: calc(var(--header-height) + 60px) 0 100px;
   background: radial-gradient(circle at 85% 20%, rgba(58, 192, 192, 0.12) 0%, transparent 45%),
-              radial-gradient(circle at 15% 50%, rgba(8, 83, 202, 0.08) 0%, transparent 40%),
-              #FFFFFF;
+    radial-gradient(circle at 15% 50%, rgba(8, 83, 202, 0.08) 0%, transparent 40%),
+    #FFFFFF;
   overflow: hidden;
 }
 
@@ -955,6 +975,58 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.7;
 }
 
+/* Partner Callout Banner & Logo Styling */
+.partner-callout-banner {
+  margin-bottom: 0;
+  background: linear-gradient(135deg, rgba(8, 83, 202, 0.08) 0%, rgba(32, 136, 201, 0.05) 50%, rgba(58, 192, 192, 0.1) 100%), #FFFFFF;
+}
+
+.partner-logo-card {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F5F9FD 100%);
+  border: 1.5px solid rgba(46, 165, 196, 0.4);
+  box-shadow: 0 16px 40px rgba(8, 83, 202, 0.12);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 340px;
+  position: relative;
+  overflow: hidden;
+  padding: 40px 32px 52px;
+}
+
+.partner-logo-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--grad-official);
+}
+
+.partner-logo-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+.partner-logo-img {
+  width: 100%;
+  max-width: 440px;
+  max-height: 240px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 16px rgba(8, 22, 47, 0.08));
+  transition: transform var(--transition-normal);
+}
+
+.partner-logo-card:hover .partner-logo-img {
+  transform: scale(1.05);
+}
+
 /* --------------------------------------------------------------------------
    11. Contact & CTA Section
    -------------------------------------------------------------------------- */
@@ -1167,7 +1239,8 @@ h1, h2, h3, h4, h5, h6 {
   margin-top: 0;
 }
 
-.legal-card p, .legal-card ul {
+.legal-card p,
+.legal-card ul {
   font-size: 1rem;
   color: #334E68;
   margin-bottom: 16px;
@@ -1195,6 +1268,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 800;
   line-height: 1;
   background: var(--grad-official);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   margin-bottom: 16px;
@@ -1253,6 +1327,26 @@ h1, h2, h3, h4, h5, h6 {
     text-align: center;
     padding: 36px 28px;
     gap: 32px;
+  }
+
+  /* Partner section: centre-align all text on tablet */
+  .regional-focus-banner.partner-callout-banner .regional-content {
+    text-align: center;
+  }
+
+  .regional-focus-banner.partner-callout-banner .regional-content .badge {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .partner-logo-card {
+    min-height: 260px;
+    padding: 32px 24px 44px;
+  }
+
+  .partner-logo-img {
+    max-width: 360px;
+    max-height: 200px;
   }
 
   .regional-highlight-card {
@@ -1322,7 +1416,8 @@ h1, h2, h3, h4, h5, h6 {
     display: none;
   }
 
-  .nav-link:hover, .nav-link.active {
+  .nav-link:hover,
+  .nav-link.active {
     background: rgba(8, 83, 202, 0.08);
     color: var(--color-blue-intel);
     border-color: rgba(46, 165, 196, 0.3);
@@ -1546,14 +1641,56 @@ h1, h2, h3, h4, h5, h6 {
     padding: 28px 18px;
     border-radius: var(--radius-md);
     margin-bottom: 48px;
+    gap: 28px;
+  }
+
+  /* Partner callout: centred, tighter on mobile */
+  .regional-focus-banner.partner-callout-banner {
+    padding: 32px 20px;
+    text-align: center;
+  }
+
+  .regional-focus-banner.partner-callout-banner .regional-content {
+    text-align: center;
+  }
+
+  .regional-focus-banner.partner-callout-banner .regional-content .badge {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Inline action buttons: stack & full-width on mobile */
+  .regional-focus-banner.partner-callout-banner div[style*="display: flex"] {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .regional-focus-banner.partner-callout-banner div[style*="display: flex"] .btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+
+  /* IVI logo card: keep proportions, reduce height */
+  .partner-logo-card {
+    min-height: 200px;
+    padding: 24px 20px 36px;
+    border-radius: var(--radius-md);
+  }
+
+  .partner-logo-img {
+    max-width: 100%;
+    max-height: 160px;
   }
 
   .regional-content h3 {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
+    line-height: 1.4;
   }
 
   .regional-content p {
-    font-size: 0.98rem;
+    font-size: 0.97rem;
     line-height: 1.65;
   }
 
@@ -1645,21 +1782,77 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+@media (max-width: 575px) {
+  .nav-container {
+    gap: 12px;
+  }
+
+  .brand-logo img {
+    height: 34px;
+  }
+
+  .nav-menu {
+    padding: 20px 16px 28px;
+  }
+
+  .nav-link {
+    font-size: 1rem;
+    min-height: 48px;
+    padding: 12px 14px;
+  }
+
+  .hero-section {
+    padding-top: calc(var(--header-height) + 28px);
+  }
+
+  .hero-stat-badge {
+    padding: 10px 14px;
+  }
+
+  .hero-journey-highlight {
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 14px;
+  }
+
+  .hero-journey-highlight svg {
+    margin-top: 3px;
+    flex-shrink: 0;
+  }
+
+  .hero-ctas {
+    gap: 12px;
+  }
+
+  .footer-top-grid {
+    gap: 30px;
+  }
+}
+
 @media (max-width: 480px) {
   :root {
     --header-height: 66px;
   }
 
   .brand-logo img {
-    height: 38px;
+    height: 36px;
   }
 
   .hero-title {
-    font-size: 1.85rem;
+    font-size: 1.78rem;
+    line-height: 1.2;
+  }
+
+  .hero-lead {
+    font-size: 1.05rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.65rem;
   }
 
   .badge {
-    font-size: 0.76rem;
+    font-size: 0.74rem;
     letter-spacing: 1px;
     padding: 5px 12px;
   }
@@ -1689,15 +1882,34 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .pillar-card {
-    padding: 24px 16px;
+    padding: 22px 16px;
   }
 
   .mission-statement-card {
-    padding: 24px 14px;
+    padding: 22px 14px;
   }
 
   .mission-statement-card p.lead {
-    font-size: 1.05rem;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .mission-subcard {
+    padding: 20px 16px;
+  }
+
+  /* Partnership section tighten up on small phones */
+  .regional-focus-banner.partner-callout-banner {
+    padding: 24px 16px;
+  }
+
+  .partner-logo-card {
+    min-height: 160px;
+    padding: 20px 16px 30px;
+  }
+
+  .partner-logo-img {
+    max-height: 130px;
   }
 
   .regional-focus-banner,
@@ -1705,20 +1917,63 @@ h1, h2, h3, h4, h5, h6 {
     padding: 22px 14px;
   }
 
-  .regional-visual-card img.premium-photo {
-    height: 190px !important;
+  .regional-content h3 {
+    font-size: 1.25rem;
   }
-}
 
-/* Extra small mobile screens (iPhone SE, etc.) */
-@media (max-width: 360px) {
-  .hero-title {
-    font-size: 1.65rem;
+  .regional-visual-card img.premium-photo {
+    height: 180px !important;
   }
 
   .btn {
-    padding: 12px 20px;
-    font-size: 0.92rem;
+    font-size: 0.93rem;
+    padding: 13px 22px;
   }
 }
 
+/* Extra small mobile screens (iPhone SE, Galaxy A series, etc.) */
+@media (max-width: 390px) {
+  .hero-title {
+    font-size: 1.6rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .btn {
+    padding: 12px 18px;
+    font-size: 0.9rem;
+    min-height: 46px;
+  }
+
+  .nav-menu {
+    padding-top: calc(18px + env(safe-area-inset-top));
+  }
+
+  .container {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .partner-logo-img {
+    max-height: 110px;
+  }
+
+  .partner-logo-card {
+    padding: 16px 12px 26px;
+  }
+
+  .mission-statement-card p.lead {
+    font-size: 0.95rem;
+  }
+
+  .pillar-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .regional-focus-banner.partner-callout-banner {
+    padding: 20px 14px;
+    gap: 20px;
+  }
+}
