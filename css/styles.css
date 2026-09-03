@@ -590,6 +590,7 @@ h6 {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  text-align: center;
 }
 
 .pillar-card::before {
@@ -622,7 +623,7 @@ h6 {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 24px;
+  margin: 0 auto 24px auto;
   color: var(--color-blue-intel);
   font-size: 1.8rem;
   border: 1px solid rgba(46, 165, 196, 0.25);
@@ -657,6 +658,7 @@ h6 {
   border-top: 1px solid rgba(8, 22, 47, 0.08);
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
 }
 
@@ -737,6 +739,7 @@ h6 {
   border-radius: var(--radius-md);
   padding: 32px 28px;
   transition: all var(--transition-normal);
+  text-align: center;
 }
 
 .mission-subcard:hover {
@@ -755,7 +758,7 @@ h6 {
   align-items: center;
   justify-content: center;
   color: #FFFFFF;
-  margin-bottom: 20px;
+  margin: 0 auto 20px auto;
 }
 
 .mission-subcard h4 {
@@ -1329,7 +1332,16 @@ h6 {
     gap: 32px;
   }
 
-  /* Partner section: centre-align all text on tablet */
+  /* Partner section: centre-align all text on tablet and push logo to top */
+  .regional-focus-banner.partner-callout-banner {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .regional-focus-banner.partner-callout-banner .partner-logo-card {
+    order: -1;
+  }
+
   .regional-focus-banner.partner-callout-banner .regional-content {
     text-align: center;
   }
